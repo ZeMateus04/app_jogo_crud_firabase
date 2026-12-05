@@ -1,21 +1,19 @@
-# TÍTULO DO PROJETO
+# APP JOGO CRUD FIREBASE
 
 `PPC-CC: PUC Poços de Caldas - Ciência da Computação`
 
-`Disciplina: NOME DA DISCIPLINA`
+`Disciplina: Engenharia de Aplicações Móveis`
 
-`20XX - Semestre XX`
+`2026 - 2° Semestre`
 
 ## Integrantes
 
-- Jeff Bezos (Usuário GitHub - E-mail GitHub)
-- Bill Gates (Usuário GitHub - E-mail GitHub)
-- Larry Ellison (Usuário GitHub - E-mail GitHub)
-- Mark Zuckerberg (Usuário GitHub - E-mail GitHub)
+- José Mateus Francisco de Oliveira Paula (ZeMateus04 - zemfop10@gmail.com)
+- Yuta Katagiri (Katagiyu - yuta.katagiri06@gmail.com)
 
 ## Professor
 
-- Mestre Yoda
+- Will Ricardo dos Santos Machado
 
 <BR/>
 <i>*Os conteúdos a serem entregues são alinhados conforme solicitado pelo(a) professor(a) da disciplina.</i>
