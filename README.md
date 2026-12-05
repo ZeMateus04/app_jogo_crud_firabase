@@ -1,4 +1,4 @@
-# APP JOGO CRUD FIREBASE
+# CARA OU COROA FIREBASE
 
 `PPC-CC: PUC Poços de Caldas - Ciência da Computação`
 
