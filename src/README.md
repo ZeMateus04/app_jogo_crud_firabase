@@ -1,13 +1,18 @@
 # Instruções de utilização
 
-Caso seu grupo desenvolva uma solução, vocês deverão apresentar nesta seção, todo o detalhamento para utilização/execução da mesma.
+Esta pasta reúne o código-fonte da aplicação **Cara ou Coroa Firebase** (React Native / Expo), integrada ao Firebase Authentication e ao Cloud Firestore.
 
-## Instalação do Site
+## Acesso via Expo Snack
+* **Link do projeto no Expo Snack:** [https://snack.expo.dev/@zemateus4/testefirebase](https://snack.expo.dev/@zemateus4/testefirebase)
 
-O site em HTML/CSS/JS é um projeto estático, logo pode ser utilizado tanto em servidores...
+## Código-fonte compactado (.zip)
+[testefirebase.zip](https://github.com/user-attachments/files/35954963/testefirebase.zip)
 
-## Histórico de versões
+## Execução local (opcional)
+1. Aceda aos ficheiros do projeto e instale as dependências:
+   ```bash
+   npm install
 
-### [0.1.0] - DD/MM/AA
-#### Adicionado
-- Adicionado ...
+2. Depois inicialize o projeto:
+   ```bash
+   npx expo start
