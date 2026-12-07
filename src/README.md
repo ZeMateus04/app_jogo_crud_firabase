@@ -16,3 +16,9 @@ Esta pasta reúne o código-fonte da aplicação **Cara ou Coroa Firebase** (Rea
 2. Depois inicialize o projeto:
    ```bash
    npx expo start
+
+## Foto do QRCODE do Expo Go 
+
+(Lembrando que a foto do QrCode abaixo foi gerada após a inicialização do projeto, logo, caso não consiga abrir o aplicativo pela imagem abaixo, recomendasse instalar as dependências do projeto em sua máquina local e rodar localmente para ter acesso ao App):
+
+<img width="193" height="230" alt="image" src="https://github.com/user-attachments/assets/0210c5ec-6cc4-440d-9d78-c371d55431e1" />
